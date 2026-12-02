@@ -1,7 +1,7 @@
 ticker,close,day_pct,rs_rating,rsi,adx,trend_template,stage,supertrend,ext_atr,rvol,pct_from_hi52,earnings,score,grade,setups,entry,stop,stop_pct,target_2r,target_3r,stop_capped,shares,position_usd,fees_usd,risk_usd,risk_budget_usd,net_rr
 EL,116.46,1.32,85.0,64.7,26.2,7,2.0,up,3.0,1.53,-3.0,2027-02-03,96.0,A+,Base breakout; Pocket pivot; Supertrend flip up,116.46,112.23,3.6,124.92,129.15,False,4.253,495.3,2.0,20.0,20.0,1.7
 VRSN,327.87,1.43,84.0,71.8,14.9,8,2.0,up,2.9,1.58,-0.0,2027-02-04,95.2,A+,Base breakout; Squeeze firing; Pocket pivot,327.87,319.11,2.7,345.39,354.15,False,2.054,673.44,2.0,19.99,20.0,1.7
-VSTS,15.78,8.01,98.0,65.8,17.7,8,2.0,up,2.3,2.64,-6.6,reported 2026-12-01,95.0,A+,Base breakout; Squeeze firing; Pocket pivot; Supertrend flip up,15.78,14.52,8.0,18.31,19.57,False,14.242,224.74,2.0,20.0,20.0,1.7
+VSTS,15.78,8.01,98.0,65.8,17.7,8,2.0,up,2.3,2.64,-6.6,2027-01-28,95.0,A+,Base breakout; Squeeze firing; Pocket pivot; Supertrend flip up,15.78,14.52,8.0,18.31,19.57,False,14.242,224.74,2.0,20.0,20.0,1.7
 MANH,253.54,1.88,95.0,58.5,24.2,8,2.0,up,2.8,1.29,-3.8,2027-02-02,93.5,A+,Pullback to 21-EMA; Pocket pivot; candle: bullish engulfing,253.54,238.9,5.8,282.83,297.47,False,1.229,311.6,2.0,20.0,20.0,1.7
 KNTK,58.65,4.03,92.0,61.0,15.3,8,2.0,up,2.2,6.24,-2.8,2027-02-24,93.3,A+,Base breakout; Supertrend flip up,58.65,56.34,3.9,63.26,65.57,False,7.806,457.82,2.0,20.0,20.0,1.7
 HLT,372.75,1.1,83.0,59.7,26.1,8,2.0,up,3.0,1.01,-2.2,2027-02-10,92.4,A+,Pullback to 21-EMA; candle: bullish engulfing,372.75,356.65,4.3,404.95,421.04,False,1.118,416.73,2.0,20.0,20.0,1.7
