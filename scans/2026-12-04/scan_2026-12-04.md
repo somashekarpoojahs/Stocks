@@ -1,10 +1,10 @@
 # Smart Scanner · 2026-12-04
 
-Data as of 2026-12-04 · 1485 stocks scored · universe sp1500
+Data as of 2026-12-04 · 1484 stocks scored · universe sp1500
 
 > **Check before acting**
 > - 1 stocks have no bar for 2026-12-04 (halted, delisted or a data gap): ITGR.
-> - Backtest: over 13,969 past signals these rules averaged +0.00R per trade, about break-even after costs. Treat today's picks as ideas to research, not proven buys.
+> - Backtest: over 13,967 past signals these rules averaged +0.00R per trade, about break-even after costs. Treat today's picks as ideas to research, not proven buys.
 
 **Market: MIXED.** Mixed signals. Be selective: only A/A+ setups, smaller size.
 
@@ -190,18 +190,18 @@ Baseline: an average stock-day returned 1.06% over the next 20 days.
 
 | group | trades | win rate % | avg R | avg win R | avg loss R | avg trade % | avg fwd20 % | bench fwd20 % |
 |---|---|---|---|---|---|---|---|---|
-| ALL | 13,969 | 40.6 | 0 | 1.46 | -1 | 0.05 | 0.83 | 0.66 |
-| score 70-80 | 8,501 | 42.4 | 0.03 | 1.43 | -1 | 0.26 | 0.98 | 0.82 |
-| score 80+ | 5,468 | 37.9 | -0.05 | 1.51 | -1 | -0.27 | 0.59 | 0.41 |
-| setup: breakout_recent | 1,076 | 34.9 | -0.13 | 1.49 | -1 | -0.71 | 0.59 | 0.69 |
-| setup: breakout_unconfirmed | 666 | 35.4 | -0.16 | 1.37 | -0.99 | -0.77 | 0.15 | 0.63 |
-| setup: fresh_flip | 2,139 | 40.8 | -0.01 | 1.42 | -1 | -0.15 | 0.54 | 0.74 |
-| setup: gap_recent | 378 | 39.2 | -0.06 | 1.31 | -0.94 | -0.47 | 0.75 | 0.29 |
-| setup: pocket_pivot | 3,849 | 43.2 | 0.06 | 1.44 | -0.98 | 0.47 | 1.27 | 0.51 |
-| setup: pullback | 3,810 | 39.4 | -0.01 | 1.51 | -1 | -0.01 | 0.61 | 0.55 |
-| setup: squeeze_fire | 1,219 | 44.7 | 0.11 | 1.46 | -0.97 | 0.65 | 1.68 | 0.99 |
+| ALL | 13,967 | 40.6 | 0 | 1.46 | -1 | 0.05 | 0.83 | 0.66 |
+| score 70-80 | 8,505 | 42.4 | 0.03 | 1.43 | -0.99 | 0.26 | 0.98 | 0.82 |
+| score 80+ | 5,462 | 37.9 | -0.05 | 1.51 | -1 | -0.27 | 0.6 | 0.42 |
+| setup: breakout_recent | 1,077 | 34.9 | -0.13 | 1.49 | -1 | -0.7 | 0.6 | 0.69 |
+| setup: breakout_unconfirmed | 667 | 35.4 | -0.16 | 1.37 | -0.99 | -0.77 | 0.15 | 0.63 |
+| setup: fresh_flip | 2,137 | 40.8 | -0.01 | 1.42 | -1 | -0.14 | 0.54 | 0.74 |
+| setup: gap_recent | 378 | 39.4 | -0.06 | 1.31 | -0.94 | -0.46 | 0.76 | 0.28 |
+| setup: pocket_pivot | 3,848 | 43.2 | 0.06 | 1.44 | -0.98 | 0.46 | 1.27 | 0.52 |
+| setup: pullback | 3,810 | 39.4 | -0.01 | 1.51 | -1 | -0 | 0.62 | 0.55 |
+| setup: squeeze_fire | 1,218 | 44.7 | 0.11 | 1.46 | -0.97 | 0.64 | 1.68 | 0.99 |
 | setup: vcp | 832 | 40.1 | -0.02 | 1.5 | -1.04 | -0.06 | 0.09 | 1.31 |
-| regime: MIXED | 2,823 | 42.9 | 0.05 | 1.46 | -1.01 | 0.57 | 2.03 | 2.16 |
+| regime: MIXED | 2,821 | 42.8 | 0.05 | 1.46 | -1.01 | 0.57 | 2.03 | 2.16 |
 | regime: RISK-OFF | 20 | 60 | 0.45 | 1.41 | -0.99 | 2.85 | 7.85 | 7.24 |
 | regime: RISK-ON | 11,126 | 40 | -0.01 | 1.46 | -0.99 | -0.08 | 0.52 | 0.27 |
 
