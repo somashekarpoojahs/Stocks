@@ -4,7 +4,8 @@ Data as of 2026-12-07 · 1488 stocks scored · universe sp1500
 
 > **Check before acting**
 > - 1 stocks have no bar for 2026-12-07 (halted, delisted or a data gap): ITGR.
-> - Backtest: over 13,955 past signals these rules averaged +0.00R per trade, about break-even after costs. Treat today's picks as ideas to research, not proven buys.
+> - Today's unfinished bar (2026-12-08) was left out: the scan uses the last complete day.
+> - Backtest: over 13,952 past signals these rules averaged +0.00R per trade, about break-even after costs. Treat today's picks as ideas to research, not proven buys.
 
 **Market: MIXED.** Mixed signals. Be selective: only A/A+ setups, smaller size.
 
@@ -181,20 +182,20 @@ Baseline: an average stock-day returned 1.08% over the next 20 days.
 
 | group | trades | win rate % | avg R | avg win R | avg loss R | avg trade % | avg fwd20 % | bench fwd20 % |
 |---|---|---|---|---|---|---|---|---|
-| ALL | 13,955 | 40.7 | 0 | 1.46 | -0.99 | 0.07 | 0.86 | 0.65 |
-| score 70-80 | 8,513 | 42.4 | 0.03 | 1.43 | -0.99 | 0.27 | 0.99 | 0.8 |
-| score 80+ | 5,442 | 38.1 | -0.04 | 1.51 | -1 | -0.25 | 0.66 | 0.43 |
-| setup: breakout_recent | 1,075 | 34.9 | -0.13 | 1.48 | -1 | -0.7 | 0.58 | 0.68 |
-| setup: breakout_unconfirmed | 668 | 35.5 | -0.15 | 1.37 | -0.99 | -0.75 | 0.16 | 0.64 |
+| ALL | 13,952 | 40.8 | 0 | 1.46 | -0.99 | 0.07 | 0.86 | 0.65 |
+| score 70-80 | 8,511 | 42.5 | 0.03 | 1.43 | -0.99 | 0.28 | 0.99 | 0.8 |
+| score 80+ | 5,441 | 38.1 | -0.04 | 1.51 | -1 | -0.25 | 0.66 | 0.43 |
+| setup: breakout_recent | 1,073 | 34.9 | -0.13 | 1.48 | -1 | -0.69 | 0.58 | 0.68 |
+| setup: breakout_unconfirmed | 668 | 35.5 | -0.15 | 1.37 | -0.99 | -0.74 | 0.16 | 0.64 |
 | setup: fresh_flip | 2,145 | 41 | -0.01 | 1.42 | -1 | -0.12 | 0.6 | 0.72 |
 | setup: gap_recent | 378 | 39.4 | -0.05 | 1.3 | -0.94 | -0.45 | 0.75 | 0.26 |
-| setup: pocket_pivot | 3,851 | 43.3 | 0.07 | 1.45 | -0.98 | 0.48 | 1.27 | 0.52 |
-| setup: pullback | 3,787 | 39.6 | -0.01 | 1.51 | -1 | 0.01 | 0.69 | 0.54 |
+| setup: pocket_pivot | 3,853 | 43.3 | 0.07 | 1.45 | -0.98 | 0.49 | 1.27 | 0.51 |
+| setup: pullback | 3,783 | 39.5 | -0.01 | 1.51 | -1 | 0.01 | 0.69 | 0.54 |
 | setup: squeeze_fire | 1,225 | 44.4 | 0.11 | 1.45 | -0.97 | 0.62 | 1.72 | 1.01 |
-| setup: vcp | 826 | 40.6 | -0.01 | 1.49 | -1.04 | -0.02 | 0.09 | 1.3 |
-| regime: MIXED | 2,859 | 43.1 | 0.06 | 1.46 | -1 | 0.62 | 1.97 | 2.02 |
-| regime: RISK-OFF | 21 | 57.1 | 0.36 | 1.41 | -1.03 | 2.5 | 6.89 | 7.01 |
-| regime: RISK-ON | 11,075 | 40.1 | -0.01 | 1.46 | -0.99 | -0.08 | 0.57 | 0.29 |
+| setup: vcp | 827 | 40.6 | -0.01 | 1.49 | -1.04 | -0.02 | 0.09 | 1.3 |
+| regime: MIXED | 2,856 | 43.1 | 0.06 | 1.46 | -1 | 0.62 | 1.97 | 2.02 |
+| regime: RISK-OFF | 20 | 60 | 0.45 | 1.41 | -0.99 | 2.85 | 7.85 | 6.9 |
+| regime: RISK-ON | 11,076 | 40.1 | -0.01 | 1.46 | -0.99 | -0.08 | 0.57 | 0.29 |
 
 
 **Max loss $** includes commissions · **Net R:R** is what the 2R target pays after commissions · RS 1–99 relative strength · Not financial advice.
