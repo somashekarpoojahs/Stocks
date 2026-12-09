@@ -63,17 +63,30 @@ def strike_for_delta(S, T, vol, call):
 
 def load(period_start):
     import yfinance as yf
+
+    def get(sym):
+        d = yf.download(sym, start=period_start, auto_adjust=False, progress=False)
+        if isinstance(d.columns, pd.MultiIndex):
+            d.columns = d.columns.get_level_values(0)
+        return d
+
     out = {}
     for tk, vix in PAIRS.items():
-        px = yf.download(tk, start=period_start, auto_adjust=False, progress=False)
-        vx = yf.download(vix, start=period_start, auto_adjust=False, progress=False)
-        if isinstance(px.columns, pd.MultiIndex):
-            px.columns = px.columns.get_level_values(0)
-            vx.columns = vx.columns.get_level_values(0)
+        px = get(tk)
         df = px[["Open", "High", "Low", "Close"]].rename(columns=str.lower)
-        df["vix"] = vx["Close"].reindex(df.index).ffill()
+        vx = get(vix)
+        if len(vx):
+            df["vix"] = vx["Close"].reindex(df.index).ffill()
+            df.attrs["vol_source"] = vix
+        else:
+            # No volatility index from Yahoo: scale VIX by this fund's realised volatility vs SPY's.
+            spy, vixd = out["SPY"], get("^VIX")["Close"]
+            rv = np.log(df.close).diff().rolling(60).std()
+            rv_spy = np.log(spy.close).diff().rolling(60).std().reindex(df.index)
+            df["vix"] = vixd.reindex(df.index).ffill() * (rv / rv_spy).clip(0.8, 2.0)
+            df.attrs["vol_source"] = "VIX x realised-vol ratio"
         out[tk] = df.dropna()
-        print(tk, len(out[tk]), out[tk].index[0].date(), out[tk].index[-1].date())
+        print(tk, len(out[tk]), out[tk].index[0].date(), out[tk].index[-1].date(), df.attrs["vol_source"])
     return out
 
 
