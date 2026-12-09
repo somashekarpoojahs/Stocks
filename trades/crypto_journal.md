@@ -1,0 +1,25 @@
+# Crypto journal (Revolut X, high-risk breakout system)
+
+Not financial advice. Many of these trades lose money. Results are shown as % and multiples only (no EUR amounts or coin quantities; this repo is public).
+
+**The 3 rules**
+1. **Entry:** buy when the last completed daily close (UTC) is above the highest high of the 20 daily candles before it.
+2. **Size and stop from ATR:** ATR = 20-day Average True Range. Stop = entry - 2 x ATR. Size = risk per trade / (2 x ATR as % of price), risk EUR 5, capped at EUR 50 per trade. Skip if below the pair's minimum order size.
+3. **Exit:** sell everything when the daily close is below the lowest low of the previous 10 daily candles, or when the 2-ATR stop is hit, whichever comes first. No fixed profit targets.
+
+Universe filter: EUR pair on Revolut X, spread <= 0.5%, >= EUR 100k traded in 24h. Spot buy only. Max 3 open trades, max 1 new idea per day.
+
+## Trades
+
+| Date | Pair | Signal | Entry | ATR stop | 10-day-low exit level | Status | Result |
+|---|---|---|---|---|---|---|---|
+
+## Running stats
+
+| Trades closed | Winners | Best result | Average result | Total result (% of money put in) |
+|---|---|---|---|---|
+| 0 | 0 | - | - | - |
+
+## Daily scan log
+
+- 2026-12-09: No breakout. 11 coins passed the liquidity filter (BTC, ETH, SOL, XRP, DOGE, PEPE, SUI, NEAR, ENA, AAVE, HYPE); all closed 2026-12-08 below their prior 20-day high after the 3-5 Dec sell-off. Closest: PEPE/EUR (20-day high 0.0000036784, ~1.07 ATR away, ATR ~9.6%), ENA/EUR (20-day high 0.1051, ~1.18 ATR away, ATR ~10.5%). BTC above its 10-day low (37750). No open trades.
