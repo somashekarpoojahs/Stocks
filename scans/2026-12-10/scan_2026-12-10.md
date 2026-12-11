@@ -1,10 +1,11 @@
 # Smart Scanner · 2026-12-10
 
-Data as of 2026-12-10 · 1490 stocks scored · universe sp1500
+Data as of 2026-12-10 · 1489 stocks scored · universe sp1500
 
 > **Check before acting**
 > - 1 stocks have no bar for 2026-12-10 (halted, delisted or a data gap): ITGR.
-> - Backtest: over 13,985 past signals these rules averaged +0.00R per trade, about break-even after costs. Treat today's picks as ideas to research, not proven buys.
+> - Today's unfinished bar (2026-12-11) was left out: the scan uses the last complete day.
+> - Backtest: over 13,924 past signals these rules averaged -0.00R per trade, about break-even after costs. Treat today's picks as ideas to research, not proven buys.
 
 **Market: RISK-OFF.** Market is weak. Most breakouts fail here. Prefer cash, puts or short setups; longs need an A+ score and half size.
 
@@ -129,7 +130,7 @@ Same pullback in an uptrend, but the Supertrend (7, 3) still points down. A dail
 | BHF | A+ | 91.5 | Breakdown; Supertrend flip down | 31.91 | 35.1 | 10 | 25.53 | 5.64 | 20 | 1.7 | 3 | 4 | 2027-02-22 |
 | ADBE | A+ | 90.1 | Breakdown | 204.02 | 222.08 | 8.9 | 167.9 | 0.996 | 19.99 | 1.7 | 12 | 3.68 | 2027-03-11 |
 | FIS | A+ | 86.7 | Breakdown | 23.32 | 25.65 | 10 | 18.66 | 7.718 | 20 | 1.7 | 3 | 1.83 | 2027-02-23 |
-| RH | A+ | 85.9 | Breakdown | 83.29 | 91.62 | 10 | 66.63 | 2.161 | 20 | 1.7 | 4 | 3.5 | 2027-03-31 |
+| RH | A+ | 85.9 | Breakdown | 83.29 | 91.62 | 10 | 66.63 | 2.161 | 20 | 1.7 | 4 | 3.57 | 2027-03-31 |
 | TFIN | A+ | 84.8 | Breakdown | 49.11 | 53.01 | 7.9 | 41.32 | 4.62 | 20 | 1.7 | 12 | 1.71 | 2027-02-01 |
 | DKS | A+ | 84.4 | Failed breakout; Supertrend flip down | 130.07 | 143.08 | 10 | 104.06 | 1.383 | 19.99 | 1.7 | 11 | 1.33 | 2027-03-09 |
 | BFAM | A+ | 82 | Breakdown | 45.61 | 49.72 | 9 | 37.39 | 4.38 | 20 | 1.7 | 5 | 2.09 | 2027-02-11 |
@@ -155,24 +156,24 @@ Same pullback in an uptrend, but the Supertrend (7, 3) still points down. A dail
 
 ## Backtest of these rules
 
-Baseline: an average stock-day returned 1.08% over the next 20 days.
+Baseline: an average stock-day returned 1.09% over the next 20 days.
 
 | group | trades | win rate % | avg R | avg win R | avg loss R | avg trade % | avg fwd20 % | bench fwd20 % |
 |---|---|---|---|---|---|---|---|---|
-| ALL | 13,985 | 40.6 | 0 | 1.45 | -0.99 | 0.04 | 0.82 | 0.59 |
-| score 70-80 | 8,541 | 42.3 | 0.03 | 1.42 | -0.99 | 0.24 | 0.97 | 0.72 |
-| score 80+ | 5,444 | 38 | -0.05 | 1.5 | -0.99 | -0.28 | 0.59 | 0.39 |
-| setup: breakout_recent | 1,077 | 34.8 | -0.14 | 1.48 | -1 | -0.71 | 0.51 | 0.65 |
-| setup: breakout_unconfirmed | 684 | 34.8 | -0.18 | 1.33 | -0.99 | -0.88 | 0.1 | 0.51 |
-| setup: fresh_flip | 2,156 | 40.9 | -0.01 | 1.42 | -1 | -0.13 | 0.49 | 0.68 |
-| setup: gap_recent | 382 | 39.8 | -0.05 | 1.3 | -0.93 | -0.4 | 0.7 | 0.17 |
-| setup: pocket_pivot | 3,854 | 43.2 | 0.07 | 1.45 | -0.98 | 0.47 | 1.3 | 0.46 |
-| setup: pullback | 3,768 | 39.4 | -0.01 | 1.5 | -1 | -0.03 | 0.63 | 0.43 |
-| setup: squeeze_fire | 1,233 | 44.2 | 0.1 | 1.44 | -0.97 | 0.58 | 1.65 | 0.99 |
-| setup: vcp | 831 | 40.3 | -0.01 | 1.5 | -1.03 | -0.03 | 0.09 | 1.28 |
-| regime: MIXED | 2,930 | 42.6 | 0.05 | 1.47 | -1 | 0.56 | 1.97 | 1.84 |
+| ALL | 13,924 | 40.5 | -0 | 1.45 | -0.99 | 0.03 | 0.81 | 0.58 |
+| score 70-80 | 8,501 | 42.3 | 0.03 | 1.42 | -0.99 | 0.23 | 0.94 | 0.71 |
+| score 80+ | 5,423 | 37.9 | -0.05 | 1.51 | -0.99 | -0.28 | 0.6 | 0.38 |
+| setup: breakout_recent | 1,077 | 34.9 | -0.13 | 1.48 | -1 | -0.73 | 0.57 | 0.65 |
+| setup: breakout_unconfirmed | 682 | 35 | -0.17 | 1.34 | -0.99 | -0.83 | 0.12 | 0.5 |
+| setup: fresh_flip | 2,150 | 40.7 | -0.01 | 1.42 | -1 | -0.16 | 0.46 | 0.67 |
+| setup: gap_recent | 375 | 39.7 | -0.04 | 1.32 | -0.93 | -0.34 | 0.65 | 0.17 |
+| setup: pocket_pivot | 3,835 | 43.2 | 0.06 | 1.44 | -0.99 | 0.46 | 1.32 | 0.46 |
+| setup: pullback | 3,759 | 39.3 | -0.02 | 1.51 | -1 | -0.05 | 0.58 | 0.41 |
+| setup: squeeze_fire | 1,219 | 44.5 | 0.11 | 1.45 | -0.97 | 0.62 | 1.66 | 0.97 |
+| setup: vcp | 827 | 39.9 | -0.02 | 1.5 | -1.03 | -0.1 | 0.03 | 1.26 |
+| regime: MIXED | 2,937 | 42.6 | 0.05 | 1.47 | -1 | 0.53 | 1.96 | 1.81 |
 | regime: RISK-OFF | 22 | 59.1 | 0.45 | 1.45 | -1 | 3.03 | 7.85 | 5.24 |
-| regime: RISK-ON | 11,033 | 40 | -0.01 | 1.45 | -0.99 | -0.1 | 0.51 | 0.25 |
+| regime: RISK-ON | 10,965 | 40 | -0.02 | 1.45 | -0.99 | -0.11 | 0.5 | 0.24 |
 
 
 **Max loss $** includes commissions · **Net R:R** is what the 2R target pays after commissions · RS 1–99 relative strength · Not financial advice.
