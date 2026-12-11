@@ -1,7 +1,7 @@
 ticker,close,day_pct,rs_rating,rsi,adx,trend_template,stage,supertrend,ext_atr,rvol,pct_from_hi52,earnings,score,grade,setups,entry,stop,stop_pct,target_2r,target_3r,stop_capped,shares,position_usd,fees_usd,risk_usd,risk_budget_usd,net_rr
 VAC,120.66,10.5,97.0,62.9,14.4,8,2.0,up,2.1,3.18,-7.4,2027-02-24,89.6,A+,Base breakout; Gap up holding; Pocket pivot; Supertrend flip up,120.66,113.99,5.5,134.0,140.68,False,2.697,325.42,2.0,20.0,20.0,1.7
 MSGK,333.84,0.35,91.0,66.7,20.1,8,2.0,up,2.7,0.56,-0.9,2027-02-09,87.3,A+,Squeeze firing,333.84,316.7,5.1,368.12,385.25,False,1.05,350.53,2.0,19.99,20.0,1.7
-FIZZ,40.41,2.25,87.0,74.2,23.6,8,2.0,up,4.3,1.08,-0.5,2026-12-10 (in 0d) ⚠,87.0,A+,Squeeze firing,40.41,38.15,5.6,44.94,47.2,False,7.951,321.3,2.0,20.0,20.0,1.7
+FIZZ,40.41,2.25,87.0,74.2,23.6,8,2.0,up,4.3,1.08,-0.5,reported 2026-12-10,87.0,A+,Squeeze firing,40.41,38.15,5.6,44.94,47.2,False,7.951,321.3,2.0,20.0,20.0,1.7
 HAE,125.73,-1.42,96.0,58.8,35.8,8,2.0,up,1.7,0.76,-4.7,2027-02-04,86.9,A+,VCP (tightening),125.73,118.05,6.1,141.09,148.77,False,2.343,294.59,2.0,20.0,20.0,1.7
 WWW,25.26,2.1,94.0,58.4,32.7,8,2.0,up,3.3,1.01,-6.3,2027-02-25,86.5,A+,Pullback to 21-EMA,25.26,23.34,7.6,29.1,31.02,False,9.378,236.89,2.0,20.0,20.0,1.7
 QNST,22.45,1.58,97.0,74.8,33.1,8,2.0,up,5.3,2.23,-0.3,2027-02-04,86.4,A+,Base breakout; Squeeze firing; Pocket pivot,22.45,21.01,6.4,25.33,26.77,False,12.512,280.89,2.0,20.0,20.0,1.7
