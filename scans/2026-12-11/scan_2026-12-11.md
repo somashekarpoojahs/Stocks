@@ -1,10 +1,10 @@
 # Smart Scanner · 2026-12-11
 
-Data as of 2026-12-11 · 1489 stocks scored · universe sp1500
+Data as of 2026-12-11 · 1490 stocks scored · universe sp1500
 
 > **Check before acting**
 > - 1 stocks have no bar for 2026-12-11 (halted, delisted or a data gap): ITGR.
-> - Backtest: over 13,969 past signals these rules averaged -0.00R per trade, about break-even after costs. Treat today's picks as ideas to research, not proven buys.
+> - Backtest: over 13,982 past signals these rules averaged -0.00R per trade, about break-even after costs. Treat today's picks as ideas to research, not proven buys.
 
 **Market: RISK-OFF.** Market is weak. Most breakouts fail here. Prefer cash, puts or short setups; longs need an A+ score and half size.
 
@@ -68,13 +68,13 @@ Data as of 2026-12-11 · 1489 stocks scored · universe sp1500
 | ITT | 56.7 | 224.82 | 233.32 | 3.8 | 82 | 56.9 | 8 | 2027-02-04 |
 | VRSK | 56.6 | 211.05 | 216.42 | 2.5 | 67 | 59.6 | 6 | 2027-02-17 |
 | HSIC | 56.5 | 86.68 | 89.83 | 3.6 | 61 | 53 | 6 | 2027-02-23 |
-| MMM | 56.4 | 186.55 | 196.08 | 5.1 | 80 | 51.6 | 8 | 2027-01-19 |
+| MMM | 56.5 | 186.55 | 196.08 | 5.1 | 81 | 51.6 | 8 | 2027-01-19 |
 | MCK | 56 | 1,071 | 1,121 | 4.6 | 86 | 54.5 | 8 | 2027-02-03 |
 | CME | 55.5 | 314.63 | 322.96 | 2.6 | 75 | 54 | 7 | 2027-02-03 |
 | NATL | 55.4 | 49.48 | 50 | 1.1 | 75 | 60.3 | 8 | 2027-02-25 |
 | SKY | 55.1 | 99.49 | 99.73 | 0.2 | 84 | 60.3 | 8 | 2027-02-02 |
+| PENN | 54.4 | 18.91 | 19.47 | 3 | 75 | 59.7 | 7 | 2027-02-25 |
 | CCK | 54.3 | 123.38 | 126.36 | 2.4 | 82 | 54.7 | 8 | 2027-02-03 |
-| PENN | 54.3 | 18.91 | 19.47 | 3 | 74 | 59.7 | 7 | 2027-02-25 |
 | MA | 54.2 | 661.33 | 681.99 | 3.1 | 87 | 54 | 8 | 2027-01-28 |
 | TPC | 54.2 | 97.59 | 101.89 | 4.4 | 91 | 57.6 | 8 | 2027-02-24 |
 | ABNB | 53.2 | 189.61 | 197.87 | 4.4 | 92 | 60 | 8 | 2027-02-11 |
@@ -148,20 +148,20 @@ Baseline: an average stock-day returned 1.08% over the next 20 days.
 
 | group | trades | win rate % | avg R | avg win R | avg loss R | avg trade % | avg fwd20 % | bench fwd20 % |
 |---|---|---|---|---|---|---|---|---|
-| ALL | 13,969 | 40.5 | -0 | 1.45 | -0.99 | 0.02 | 0.8 | 0.57 |
-| score 70-80 | 8,536 | 42.1 | 0.02 | 1.42 | -0.99 | 0.21 | 0.92 | 0.7 |
-| score 80+ | 5,433 | 37.9 | -0.05 | 1.51 | -0.99 | -0.28 | 0.6 | 0.37 |
-| setup: breakout_recent | 1,080 | 34.9 | -0.13 | 1.48 | -1 | -0.73 | 0.56 | 0.66 |
-| setup: breakout_unconfirmed | 684 | 34.8 | -0.18 | 1.34 | -0.99 | -0.86 | 0.11 | 0.49 |
-| setup: fresh_flip | 2,156 | 40.8 | -0.01 | 1.41 | -1 | -0.16 | 0.46 | 0.65 |
-| setup: gap_recent | 375 | 39.5 | -0.04 | 1.33 | -0.93 | -0.37 | 0.6 | 0.13 |
-| setup: pocket_pivot | 3,848 | 43.1 | 0.06 | 1.45 | -0.99 | 0.44 | 1.31 | 0.45 |
-| setup: pullback | 3,773 | 39.1 | -0.02 | 1.51 | -1 | -0.07 | 0.56 | 0.4 |
-| setup: squeeze_fire | 1,222 | 44.5 | 0.11 | 1.45 | -0.97 | 0.61 | 1.66 | 0.96 |
-| setup: vcp | 831 | 40 | -0.03 | 1.49 | -1.03 | -0.1 | 0.02 | 1.25 |
-| regime: MIXED | 2,947 | 42.4 | 0.05 | 1.47 | -1 | 0.51 | 1.96 | 1.81 |
-| regime: RISK-OFF | 28 | 46.4 | 0.11 | 1.45 | -1.05 | 1.07 | 6.89 | 4.1 |
-| regime: RISK-ON | 10,994 | 39.9 | -0.02 | 1.45 | -0.99 | -0.12 | 0.49 | 0.23 |
+| ALL | 13,982 | 40.5 | -0 | 1.45 | -0.99 | 0.02 | 0.8 | 0.57 |
+| score 70-80 | 8,541 | 42.1 | 0.02 | 1.42 | -0.99 | 0.21 | 0.92 | 0.69 |
+| score 80+ | 5,441 | 37.9 | -0.04 | 1.51 | -0.99 | -0.27 | 0.61 | 0.37 |
+| setup: breakout_recent | 1,080 | 35 | -0.13 | 1.48 | -1 | -0.72 | 0.56 | 0.65 |
+| setup: breakout_unconfirmed | 686 | 34.8 | -0.18 | 1.34 | -0.99 | -0.86 | 0.08 | 0.49 |
+| setup: fresh_flip | 2,159 | 40.7 | -0.02 | 1.42 | -1 | -0.17 | 0.45 | 0.64 |
+| setup: gap_recent | 376 | 39.6 | -0.04 | 1.32 | -0.93 | -0.36 | 0.61 | 0.12 |
+| setup: pocket_pivot | 3,847 | 43.1 | 0.06 | 1.44 | -0.99 | 0.44 | 1.31 | 0.45 |
+| setup: pullback | 3,781 | 39.2 | -0.02 | 1.51 | -1 | -0.05 | 0.59 | 0.4 |
+| setup: squeeze_fire | 1,223 | 44.5 | 0.11 | 1.45 | -0.97 | 0.6 | 1.66 | 0.97 |
+| setup: vcp | 830 | 39.8 | -0.03 | 1.49 | -1.03 | -0.13 | -0.01 | 1.25 |
+| regime: MIXED | 2,951 | 42.5 | 0.05 | 1.47 | -1 | 0.52 | 1.96 | 1.81 |
+| regime: RISK-OFF | 27 | 48.1 | 0.17 | 1.45 | -1.02 | 1.28 | 7.85 | 3.91 |
+| regime: RISK-ON | 11,004 | 39.9 | -0.02 | 1.45 | -0.99 | -0.12 | 0.49 | 0.23 |
 
 
 **Max loss $** includes commissions · **Net R:R** is what the 2R target pays after commissions · RS 1–99 relative strength · Not financial advice.
