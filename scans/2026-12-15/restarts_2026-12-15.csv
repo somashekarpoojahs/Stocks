@@ -1,0 +1,2 @@
+ticker,close,day_pct,rs_rating,rsi,adx,trend_template,stage,supertrend,ext_atr,rvol,pct_from_hi52,earnings,flip_day,pullback_pct,line,entry,stop,stop_pct,target_2r,target_3r,stop_capped,shares,position_usd,fees_usd,risk_usd,risk_budget_usd,net_rr
+IRDM,48.09,4.45,98.0,63.9,14.0,7,2.0,up,2.2,5.51,-15.6,2027-02-11,2026-12-15,-17.0,43.01,48.09,43.01,10.6,58.26,63.34,False,3.54,170.24,2.0,20.0,20.0,1.7
