@@ -3,7 +3,8 @@
 Data as of 2026-12-17 · 1492 stocks scored · universe sp1500
 
 > **Check before acting**
-> - Backtest: over 14,017 past signals these rules averaged -0.01R per trade, about break-even after costs. Treat today's picks as ideas to research, not proven buys.
+> - Today's unfinished bar (2026-12-18) was left out: the scan uses the last complete day.
+> - Backtest: over 14,016 past signals these rules averaged -0.01R per trade, about break-even after costs. Treat today's picks as ideas to research, not proven buys.
 
 **Market: RISK-OFF.** Market is weak. Most breakouts fail here. Prefer cash, puts or short setups; longs need an A+ score and half size.
 
@@ -166,18 +167,18 @@ Baseline: an average stock-day returned 1.05% over the next 20 days.
 
 | group | trades | win rate % | avg R | avg win R | avg loss R | avg trade % | avg fwd20 % | bench fwd20 % |
 |---|---|---|---|---|---|---|---|---|
-| ALL | 14,017 | 40.1 | -0.01 | 1.45 | -0.99 | -0.03 | 0.75 | 0.53 |
+| ALL | 14,016 | 40.1 | -0.01 | 1.45 | -0.99 | -0.03 | 0.75 | 0.53 |
 | score 70-80 | 8,601 | 41.5 | 0.01 | 1.42 | -0.99 | 0.14 | 0.86 | 0.66 |
-| score 80+ | 5,416 | 37.9 | -0.05 | 1.51 | -0.99 | -0.3 | 0.58 | 0.32 |
-| setup: breakout_recent | 1,076 | 34.6 | -0.14 | 1.49 | -1 | -0.75 | 0.52 | 0.59 |
-| setup: breakout_unconfirmed | 680 | 34.7 | -0.19 | 1.34 | -0.99 | -0.93 | 0.06 | 0.4 |
-| setup: fresh_flip | 2,164 | 40.2 | -0.03 | 1.41 | -1 | -0.27 | 0.33 | 0.63 |
-| setup: gap_recent | 373 | 39.7 | -0.05 | 1.3 | -0.94 | -0.42 | 0.63 | 0.1 |
+| score 80+ | 5,415 | 37.9 | -0.05 | 1.51 | -0.99 | -0.3 | 0.58 | 0.32 |
+| setup: breakout_recent | 1,077 | 34.5 | -0.14 | 1.49 | -1 | -0.75 | 0.52 | 0.59 |
+| setup: breakout_unconfirmed | 681 | 34.7 | -0.19 | 1.34 | -0.99 | -0.93 | 0.06 | 0.4 |
+| setup: fresh_flip | 2,163 | 40.2 | -0.03 | 1.41 | -1 | -0.27 | 0.33 | 0.63 |
+| setup: gap_recent | 372 | 39.8 | -0.05 | 1.3 | -0.94 | -0.41 | 0.63 | 0.09 |
 | setup: pocket_pivot | 3,876 | 42.5 | 0.05 | 1.45 | -0.99 | 0.37 | 1.27 | 0.43 |
-| setup: pullback | 3,801 | 39 | -0.02 | 1.51 | -1 | -0.08 | 0.55 | 0.34 |
+| setup: pullback | 3,800 | 39.1 | -0.02 | 1.51 | -1 | -0.08 | 0.55 | 0.34 |
 | setup: squeeze_fire | 1,212 | 44.3 | 0.1 | 1.45 | -0.97 | 0.58 | 1.64 | 0.93 |
 | setup: vcp | 835 | 39.5 | -0.04 | 1.49 | -1.03 | -0.15 | -0.01 | 1.21 |
-| regime: MIXED | 3,070 | 41.2 | 0.01 | 1.46 | -1 | 0.35 | 1.71 | 1.73 |
+| regime: MIXED | 3,069 | 41.2 | 0.01 | 1.46 | -1 | 0.35 | 1.71 | 1.73 |
 | regime: RISK-OFF | 50 | 26 | -0.41 | 1.45 | -1.06 | -2.11 | 7.85 | 2.88 |
 | regime: RISK-ON | 10,897 | 39.9 | -0.02 | 1.45 | -0.99 | -0.13 | 0.48 | 0.18 |
 
