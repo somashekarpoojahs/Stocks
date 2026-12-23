@@ -4,7 +4,7 @@ Data as of 2026-12-21 · 1492 stocks scored · universe sp1500
 
 > **Check before acting**
 > - 1488 stocks have no bar for 2026-12-22 (halted, delisted or a data gap): A, AA, AAL, AAMI, AAON, AAP, AAPL, AAT, ABBV, ABCB ….
-> - Backtest: over 13,904 past signals these rules averaged -0.00R per trade, about break-even after costs. Treat today's picks as ideas to research, not proven buys.
+> - Backtest: over 13,903 past signals these rules averaged -0.00R per trade, about break-even after costs. Treat today's picks as ideas to research, not proven buys.
 
 **Market: RISK-OFF.** Market is weak. Most breakouts fail here. Prefer cash, puts or short setups; longs need an A+ score and half size.
 
@@ -169,18 +169,18 @@ Baseline: an average stock-day returned 1.04% over the next 20 days.
 
 | group | trades | win rate % | avg R | avg win R | avg loss R | avg trade % | avg fwd20 % | bench fwd20 % |
 |---|---|---|---|---|---|---|---|---|
-| ALL | 13,904 | 40.4 | -0 | 1.46 | -0.99 | 0 | 0.79 | 0.58 |
-| score 70-80 | 8,552 | 41.9 | 0.02 | 1.43 | -0.99 | 0.18 | 0.96 | 0.73 |
-| score 80+ | 5,352 | 37.9 | -0.05 | 1.5 | -0.99 | -0.29 | 0.53 | 0.35 |
-| setup: breakout_recent | 1,071 | 34 | -0.15 | 1.5 | -1 | -0.83 | 0.52 | 0.63 |
-| setup: breakout_unconfirmed | 676 | 34.8 | -0.2 | 1.31 | -1 | -0.99 | 0.02 | 0.49 |
-| setup: fresh_flip | 2,140 | 40.7 | -0.02 | 1.41 | -1 | -0.18 | 0.42 | 0.66 |
-| setup: gap_recent | 374 | 39.8 | -0.04 | 1.31 | -0.94 | -0.35 | 0.64 | 0.12 |
-| setup: pocket_pivot | 3,836 | 42.8 | 0.05 | 1.45 | -0.99 | 0.4 | 1.29 | 0.47 |
-| setup: pullback | 3,786 | 39.4 | -0.01 | 1.51 | -1 | -0.03 | 0.58 | 0.43 |
+| ALL | 13,903 | 40.4 | -0 | 1.46 | -0.99 | 0 | 0.79 | 0.58 |
+| score 70-80 | 8,549 | 42 | 0.02 | 1.43 | -0.99 | 0.19 | 0.97 | 0.73 |
+| score 80+ | 5,354 | 37.9 | -0.05 | 1.51 | -0.99 | -0.29 | 0.52 | 0.35 |
+| setup: breakout_recent | 1,070 | 34 | -0.15 | 1.5 | -1 | -0.82 | 0.53 | 0.63 |
+| setup: breakout_unconfirmed | 676 | 34.6 | -0.2 | 1.32 | -1 | -0.99 | 0 | 0.48 |
+| setup: fresh_flip | 2,138 | 40.7 | -0.02 | 1.41 | -1 | -0.18 | 0.42 | 0.66 |
+| setup: gap_recent | 373 | 39.9 | -0.04 | 1.31 | -0.94 | -0.35 | 0.65 | 0.12 |
+| setup: pocket_pivot | 3,838 | 42.8 | 0.06 | 1.45 | -0.99 | 0.4 | 1.29 | 0.47 |
+| setup: pullback | 3,787 | 39.3 | -0.01 | 1.51 | -1 | -0.03 | 0.57 | 0.43 |
 | setup: squeeze_fire | 1,203 | 44.1 | 0.1 | 1.45 | -0.97 | 0.56 | 1.68 | 0.94 |
 | setup: vcp | 818 | 40.6 | -0 | 1.5 | -1.03 | -0.01 | 0.21 | 1.3 |
-| regime: MIXED | 3,149 | 41.6 | 0.03 | 1.47 | -1 | 0.39 | 1.86 | 1.85 |
+| regime: MIXED | 3,148 | 41.6 | 0.03 | 1.47 | -1 | 0.39 | 1.86 | 1.85 |
 | regime: RISK-OFF | 55 | 30.9 | -0.28 | 1.45 | -1.06 | -1.15 | 7.65 | 4.33 |
 | regime: RISK-ON | 10,700 | 40.1 | -0.01 | 1.45 | -0.99 | -0.11 | 0.48 | 0.19 |
 
