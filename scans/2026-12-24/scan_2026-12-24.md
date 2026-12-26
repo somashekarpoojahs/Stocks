@@ -4,7 +4,7 @@ Data as of 2026-12-24 · 1493 stocks scored · universe sp1500
 
 > **Check before acting**
 > - Today's bar looks unfinished: the typical stock traded only 29% of its normal volume. Breakouts need volume, so re-run after the US close (about 21:00 Irish time) before acting.
-> - Backtest: over 13,904 past signals these rules averaged -0.00R per trade, about break-even after costs. Treat today's picks as ideas to research, not proven buys.
+> - Backtest: over 13,906 past signals these rules averaged -0.00R per trade, about break-even after costs. Treat today's picks as ideas to research, not proven buys.
 
 **Market: RISK-ON.** Trend and breadth are healthy. Breakouts work best in this regime.
 
@@ -179,20 +179,20 @@ Baseline: an average stock-day returned 1.03% over the next 20 days.
 
 | group | trades | win rate % | avg R | avg win R | avg loss R | avg trade % | avg fwd20 % | bench fwd20 % |
 |---|---|---|---|---|---|---|---|---|
-| ALL | 13,904 | 40.4 | -0 | 1.45 | -0.99 | -0 | 0.79 | 0.61 |
-| score 70-80 | 8,573 | 42 | 0.02 | 1.43 | -0.99 | 0.19 | 0.97 | 0.75 |
-| score 80+ | 5,331 | 37.9 | -0.05 | 1.5 | -0.99 | -0.32 | 0.5 | 0.37 |
+| ALL | 13,906 | 40.4 | -0 | 1.45 | -0.99 | -0 | 0.79 | 0.61 |
+| score 70-80 | 8,575 | 42 | 0.02 | 1.43 | -0.99 | 0.19 | 0.96 | 0.75 |
+| score 80+ | 5,331 | 37.9 | -0.05 | 1.5 | -0.99 | -0.31 | 0.51 | 0.38 |
 | setup: breakout_recent | 1,071 | 34.1 | -0.15 | 1.49 | -1 | -0.81 | 0.59 | 0.64 |
-| setup: breakout_unconfirmed | 675 | 35 | -0.19 | 1.33 | -1 | -0.95 | 0.04 | 0.54 |
-| setup: fresh_flip | 2,133 | 40.8 | -0.01 | 1.41 | -1 | -0.17 | 0.41 | 0.68 |
-| setup: gap_recent | 378 | 39.7 | -0.05 | 1.29 | -0.94 | -0.44 | 0.71 | 0.18 |
-| setup: pocket_pivot | 3,846 | 42.8 | 0.05 | 1.45 | -0.99 | 0.39 | 1.27 | 0.5 |
-| setup: pullback | 3,796 | 39.4 | -0.01 | 1.5 | -1 | -0.03 | 0.56 | 0.46 |
-| setup: squeeze_fire | 1,189 | 44 | 0.1 | 1.45 | -0.97 | 0.54 | 1.64 | 0.96 |
+| setup: breakout_unconfirmed | 676 | 35.1 | -0.19 | 1.33 | -1 | -0.95 | 0.04 | 0.55 |
+| setup: fresh_flip | 2,134 | 40.8 | -0.01 | 1.41 | -1 | -0.17 | 0.4 | 0.68 |
+| setup: gap_recent | 377 | 39.8 | -0.05 | 1.29 | -0.94 | -0.44 | 0.72 | 0.17 |
+| setup: pocket_pivot | 3,847 | 42.8 | 0.05 | 1.44 | -0.99 | 0.39 | 1.27 | 0.5 |
+| setup: pullback | 3,797 | 39.4 | -0.01 | 1.5 | -1 | -0.03 | 0.56 | 0.47 |
+| setup: squeeze_fire | 1,188 | 43.9 | 0.1 | 1.45 | -0.97 | 0.53 | 1.64 | 0.96 |
 | setup: vcp | 816 | 40.7 | -0 | 1.49 | -1.03 | -0.03 | 0.22 | 1.31 |
-| regime: MIXED | 3,261 | 41.1 | 0.01 | 1.45 | -1 | 0.3 | 1.72 | 1.83 |
+| regime: MIXED | 3,259 | 41.1 | 0.01 | 1.45 | -1 | 0.3 | 1.72 | 1.83 |
 | regime: RISK-OFF | 63 | 33.3 | -0.24 | 1.34 | -1.03 | -0.9 | 4.53 | 4.42 |
-| regime: RISK-ON | 10,580 | 40.2 | -0.01 | 1.45 | -0.99 | -0.09 | 0.49 | 0.21 |
+| regime: RISK-ON | 10,584 | 40.2 | -0.01 | 1.45 | -0.99 | -0.09 | 0.49 | 0.21 |
 
 
 **Max loss $** includes commissions · **Net R:R** is what the 2R target pays after commissions · RS 1–99 relative strength · Not financial advice.
