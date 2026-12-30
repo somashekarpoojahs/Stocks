@@ -1,10 +1,10 @@
 # Smart Scanner · 2026-12-28
 
-Data as of 2026-12-28 · 1492 stocks scored · universe sp1500
+Data as of 2026-12-28 · 1493 stocks scored · universe sp1500
 
 > **Check before acting**
-> - Today's unfinished bar (2026-12-29) was left out: the scan uses the last complete day.
-> - Backtest: over 13,852 past signals these rules averaged -0.00R per trade, about break-even after costs. Treat today's picks as ideas to research, not proven buys.
+> - 1492 stocks have no bar for 2026-12-29 (halted, delisted or a data gap): A, AA, AAL, AAMI, AAON, AAP, AAPL, AAT, ABBV, ABCB ….
+> - Backtest: over 13,850 past signals these rules averaged -0.00R per trade, about break-even after costs. Treat today's picks as ideas to research, not proven buys.
 
 **Market: RISK-ON.** Trend and breadth are healthy. Breakouts work best in this regime.
 
@@ -23,7 +23,6 @@ Data as of 2026-12-28 · 1492 stocks scored · universe sp1500
 | DGX | A+ | 85.9 | VCP (tightening) | 271.42 | 262.05 | 3.5 | 290.16 | 1.921 | 20 | 1.7 | 89 | 0.4 | 2027-02-09 |
 | PFGC | A+ | 85.8 | Pullback to 21-EMA; candle: bullish engulfing | 112.26 | 107.77 | 4 | 121.24 | 4.009 | 20 | 1.7 | 80 | 0.57 | 2027-02-03 |
 | PLMR | A+ | 85 | Squeeze firing | 177.35 | 168.96 | 4.7 | 194.14 | 2.144 | 20 | 1.7 | 95 | 0.39 | 2027-02-11 |
-| ITT | A+ | 84.8 | VCP (tightening) | 230.13 | 218.93 | 4.9 | 252.53 | 1.607 | 20 | 1.7 | 80 | 0.51 | 2027-02-04 |
 | VNT | A+ | 84.8 | Pullback to 21-EMA | 44.58 | 42.25 | 5.2 | 49.24 | 7.728 | 20 | 1.7 | 93 | 0.64 | 2027-02-11 |
 | PRG | A+ | 84.3 | VCP (tightening) | 46.21 | 43.2 | 6.5 | 52.22 | 5.985 | 20 | 1.7 | 94 | 0.32 | 2027-02-24 |
 | YOU | A+ | 82.7 | Pullback to 21-EMA | 58.12 | 52.31 | 10 | 69.74 | 3.097 | 20 | 1.7 | 92 | 1.36 | 2027-02-24 |
@@ -31,7 +30,7 @@ Data as of 2026-12-28 · 1492 stocks scored · universe sp1500
 | FCN | A+ | 81.2 | VCP (tightening) | 207.86 | 198.57 | 4.5 | 226.44 | 1.937 | 20 | 1.7 | 94 | 0.47 | 2027-02-25 |
 | SLG | A | 91.8 | Squeeze firing; Supertrend flip up | 52.97 | 49.74 | 6.1 | 59.42 | 5.58 | 20 | 1.7 | 79 | 0.44 | 2027-01-27 |
 | LTC | A | 90.6 | Squeeze firing; Supertrend flip up | 45.13 | 43.19 | 4.3 | 49.01 | 9.281 | 20 | 1.7 | 79 | 0.7 | 2027-02-23 |
-| CR | A | 89 | VCP (tightening) | 231.63 | 219.59 | 5.2 | 255.72 | 1.494 | 19.99 | 1.7 | 78 | 0.65 | 2027-01-25 |
+| CR | A | 89.1 | VCP (tightening) | 231.63 | 219.59 | 5.2 | 255.72 | 1.494 | 19.99 | 1.7 | 79 | 0.65 | 2027-01-25 |
 | GM | A | 87.1 | Squeeze firing; Supertrend flip up | 90.83 | 85.07 | 6.3 | 102.35 | 3.123 | 20 | 1.7 | 74 | 0.43 | 2027-01-27 |
 | ARMK | A | 86.9 | Breakout, volume unconfirmed | 61.37 | 58.69 | 4.4 | 66.73 | 6.715 | 20 | 1.7 | 90 | 0.5 | 2027-02-10 |
 | CLF | A | 86.5 | Supertrend flip up | 13.7 | 12.37 | 9.7 | 16.36 | 13.553 | 20 | 1.7 | 90 | 0.81 | 2027-02-08 |
@@ -44,6 +43,7 @@ Data as of 2026-12-28 · 1492 stocks scored · universe sp1500
 | CHEF | A | 84.5 | Supertrend flip up | 118.03 | 110.95 | 6 | 132.19 | 2.542 | 20 | 1.7 | 95 | 1.01 | 2027-02-10 |
 | AMH | A | 84.4 | Squeeze firing | 34.1 | 33.08 | 3 | 36.15 | 17.568 | 20 | 1.7 | 69 | 0.46 | 2027-02-18 |
 | DPZ | A | 84.2 | Squeeze firing | 380.4 | 363.01 | 4.6 | 415.18 | 1.035 | 20 | 1.7 | 79 | 0.7 | 2027-02-22 |
+| SIRI | A | 84.1 | Supertrend flip up | 33.55 | 31.99 | 4.6 | 36.66 | 11.568 | 20 | 1.7 | 94 | 0.56 | 2027-02-04 |
 
 ## Watchlist: set a price alert at the pivot
 
@@ -73,8 +73,8 @@ Data as of 2026-12-28 · 1492 stocks scored · universe sp1500
 | PG | 70.5 | 175.35 | 178.24 | 1.6 | 82 | 59.2 | 8 | 2027-01-22 |
 | CBOE | 70.4 | 375.5 | 391.37 | 4.2 | 96 | 58 | 7 | 2027-02-05 |
 | ICE | 70.3 | 182.04 | 184.4 | 1.3 | 84 | 62.6 | 7 | 2027-02-04 |
-| SARO | 70.1 | 29.02 | 30.08 | 3.7 | 73 | 58 | 7 | 2027-02-25 |
 | EXLS | 70.1 | 45.78 | 46.94 | 2.5 | 94 | 61.1 | 8 | 2027-02-23 |
+| SARO | 70.1 | 29.02 | 30.08 | 3.7 | 73 | 58 | 7 | 2027-02-25 |
 | USPH | 69.8 | 99.15 | 101.77 | 2.6 | 87 | 56.8 | 8 | 2027-02-24 |
 | WMG | 69.7 | 34.05 | 34.47 | 1.2 | 88 | 61.7 | 8 | 2027-02-04 |
 | LIVN | 69.7 | 96.16 | 100.36 | 4.4 | 92 | 54.2 | 8 | 2027-02-24 |
@@ -154,11 +154,11 @@ Same pullback in an uptrend, but the Supertrend (7, 3) still points down. A dail
 | HTO | B | 64.9 | Supertrend flip down | 55.14 | 58.01 | 5.2 | 49.41 | 6.277 | 20 | 1.7 | 36 | 0.54 | 2027-02-24 |
 | FUN | B | 64.6 | Supertrend flip down | 9.57 | 10.53 | 10 | 7.66 | 18.808 | 20 | 1.7 | 5 | 0.35 | 2027-02-25 |
 | DHI | B | 64.2 | Supertrend flip down; candle: shooting star | 131.21 | 138.68 | 5.7 | 116.27 | 2.41 | 20 | 1.7 | 27 | 0.59 | 2027-01-19 |
-| PSMT | B | 63.8 | Failed breakout; Supertrend flip down | 158.34 | 168.27 | 6.3 | 138.49 | 1.813 | 20 | 1.7 | 44 | 0.82 | 2027-01-06 |
+| PSMT | B | 63.8 | Failed breakout; Supertrend flip down | 158.34 | 168.27 | 6.3 | 138.49 | 1.813 | 20 | 1.7 | 44 | 0.82 | 2027-01-06 (in 7d) ⚠ |
 | OSIS | B | 63.7 | Supertrend flip down | 186.51 | 199.66 | 7.1 | 160.21 | 1.368 | 19.99 | 1.7 | 15 | 1.05 | 2027-01-28 |
 | STEP | B | 62.6 | Supertrend flip down | 41.99 | 46.19 | 10 | 33.59 | 4.286 | 20 | 1.7 | 28 | 0.71 | 2027-02-04 |
 | EVR | B | 62 | Supertrend flip down | 279.93 | 298.39 | 6.6 | 243.01 | 0.975 | 20 | 1.7 | 35 | 0.3 | 2027-02-03 |
-| COCO | B | 61.8 | Supertrend flip down | 55.29 | 60.82 | 10 | 44.23 | 3.255 | 20 | 1.7 | 38 | 0.88 | 2027-02-17 |
+| COCO | B | 61.7 | Supertrend flip down | 55.29 | 60.82 | 10 | 44.23 | 3.255 | 20 | 1.7 | 39 | 0.88 | 2027-02-17 |
 | IP | B | 60.4 | Supertrend flip down | 30.55 | 32.79 | 7.3 | 26.06 | 8.018 | 20 | 1.7 | 19 | 0.46 | 2027-02-02 |
 | GME | B | 60.2 | Supertrend flip down | 21.5 | 23.62 | 9.9 | 17.26 | 8.486 | 20 | 1.7 | 32 | 0.73 | 2027-03-23 |
 | SRE | B | 60.2 | Supertrend flip down | 79.17 | 82.04 | 3.6 | 73.42 | 6.261 | 20 | 1.7 | 31 | 0.67 | 2027-02-25 |
@@ -169,20 +169,20 @@ Baseline: an average stock-day returned 1.01% over the next 20 days.
 
 | group | trades | win rate % | avg R | avg win R | avg loss R | avg trade % | avg fwd20 % | bench fwd20 % |
 |---|---|---|---|---|---|---|---|---|
-| ALL | 13,852 | 40.5 | -0 | 1.45 | -0.99 | 0.01 | 0.76 | 0.59 |
-| score 70-80 | 8,550 | 42 | 0.02 | 1.43 | -0.99 | 0.19 | 0.95 | 0.73 |
+| ALL | 13,850 | 40.5 | -0 | 1.45 | -0.99 | 0.01 | 0.76 | 0.59 |
+| score 70-80 | 8,548 | 42 | 0.02 | 1.43 | -0.99 | 0.19 | 0.95 | 0.72 |
 | score 80+ | 5,302 | 38.1 | -0.04 | 1.5 | -0.99 | -0.28 | 0.45 | 0.36 |
-| setup: breakout_recent | 1,070 | 34.3 | -0.14 | 1.49 | -1 | -0.79 | 0.58 | 0.64 |
-| setup: breakout_unconfirmed | 663 | 35.9 | -0.17 | 1.32 | -1 | -0.89 | -0.08 | 0.5 |
+| setup: breakout_recent | 1,069 | 34.3 | -0.14 | 1.49 | -1 | -0.79 | 0.58 | 0.65 |
+| setup: breakout_unconfirmed | 664 | 36 | -0.17 | 1.33 | -1 | -0.87 | -0.06 | 0.5 |
 | setup: fresh_flip | 2,109 | 40.7 | -0.01 | 1.42 | -1 | -0.18 | 0.4 | 0.66 |
 | setup: gap_recent | 375 | 40 | -0.05 | 1.29 | -0.94 | -0.38 | 0.66 | 0.18 |
-| setup: pocket_pivot | 3,829 | 42.7 | 0.05 | 1.44 | -0.99 | 0.38 | 1.25 | 0.48 |
-| setup: pullback | 3,806 | 39.5 | -0.01 | 1.5 | -1 | -0.01 | 0.54 | 0.42 |
-| setup: squeeze_fire | 1,192 | 44.1 | 0.1 | 1.45 | -0.97 | 0.58 | 1.61 | 0.97 |
+| setup: pocket_pivot | 3,828 | 42.7 | 0.05 | 1.44 | -0.99 | 0.38 | 1.24 | 0.48 |
+| setup: pullback | 3,804 | 39.5 | -0.01 | 1.5 | -1 | -0.02 | 0.54 | 0.42 |
+| setup: squeeze_fire | 1,193 | 44.2 | 0.1 | 1.46 | -0.97 | 0.59 | 1.62 | 0.97 |
 | setup: vcp | 808 | 41 | 0 | 1.48 | -1.03 | 0 | 0.1 | 1.28 |
-| regime: MIXED | 3,263 | 41.4 | 0.02 | 1.45 | -0.99 | 0.35 | 1.69 | 1.76 |
+| regime: MIXED | 3,263 | 41.4 | 0.02 | 1.46 | -0.99 | 0.35 | 1.69 | 1.76 |
 | regime: RISK-OFF | 67 | 31.3 | -0.29 | 1.34 | -1.03 | -1.16 | 4.28 | 4.3 |
-| regime: RISK-ON | 10,522 | 40.3 | -0.01 | 1.45 | -0.99 | -0.09 | 0.46 | 0.2 |
+| regime: RISK-ON | 10,520 | 40.3 | -0.01 | 1.45 | -0.99 | -0.09 | 0.46 | 0.2 |
 
 
 **Max loss $** includes commissions · **Net R:R** is what the 2R target pays after commissions · RS 1–99 relative strength · Not financial advice.
